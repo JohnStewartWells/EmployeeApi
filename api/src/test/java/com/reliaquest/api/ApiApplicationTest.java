@@ -23,13 +23,15 @@ class ApiApplicationTest {
 
         //Manual testing was done here on all methods; Newborn baby means I wish I had more time to write tests.
         //sorry about that.
-
-        //employeeController.getTopTenHighestEarningEmployeeNames();
-        //employeeController.getEmployeesByNameSearch("Bernard McGlynn");
+        employeeController.deleteEmployeeById("57d93ce9-f1be-4576-8910-9de1363988c5");
+        employeeController.getAllEmployees();
+//        employeeController.getEmployeeById("ad533ff2-c3a6-4182-a5be-f641c4d1532a");
+//        employeeController.getTopTenHighestEarningEmployeeNames();
+//        employeeController.getEmployeesByNameSearch("Mr");
 
         EmployeeToBeCreated employee = new EmployeeToBeCreated();
         employee.setAge(24);
-        employee.setName("Its 4AM");
+        employee.setName("It's 4AM");
         employee.setSalary(40000);
         employee.setTitle("CM");
 
